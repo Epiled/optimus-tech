@@ -123,7 +123,7 @@ npm run test:coverage
 
 Access the live application below to interact with the interface and run your own performance tests
 
-7-days-optimus-tech: [https://epiled.github.io/7-days-optimus-tech/](https://epiled.github.io/7-days-optimus-tech/)
+7-days-optimus-tech: [https://optimus-tech-7-days.vercel.app/](https://optimus-tech-7-days.vercel.app/)
 
 ### Desktop
 
