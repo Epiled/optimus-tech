@@ -5,13 +5,13 @@
 
 ## Website
 
-- Homepage: https://optimus-tech-7-days.vercel.app/
-- Login: https://optimus-tech-7-days.vercel.app/login
-- Registration: https://optimus-tech-7-days.vercel.app/cadastro
-- Dashboard: https://optimus-tech-7-days.vercel.app/dashboard
-- Job listings: https://optimus-tech-7-days.vercel.app/vagas
-- Job details: https://optimus-tech-7-days.vercel.app/vagas/{id}
-- Job application: https://optimus-tech-7-days.vercel.app/vagas/application/{id}
+- [Homepage](https://optimus-tech-7-days.vercel.app)
+- [Login](https://optimus-tech-7-days.vercel.applogin)
+- [Registration](https://optimus-tech-7-days.vercel.appcadastro)
+- [Dashboard](https://optimus-tech-7-days.vercel.appdashboard)
+- [Job Listings](https://optimus-tech-7-days.vercel.appvagas)
+- [Job Details](https://optimus-tech-7-days.vercel.appvagas/{id})
+- [Job Application](https://optimus-tech-7-days.vercel.appvagas/application/{id})
 
 ## About
 
