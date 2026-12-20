@@ -1,0 +1,31 @@
+
+# Optimus Tech
+
+> Optimus Tech is a technology company focused on connecting talent with professional opportunities.
+
+## Website
+
+- Homepage: https://optimus-tech-7-days.vercel.app/
+- Login: https://optimus-tech-7-days.vercel.app/login
+- Registration: https://optimus-tech-7-days.vercel.app/cadastro
+- Dashboard: https://optimus-tech-7-days.vercel.app/dashboard
+- Job listings: https://optimus-tech-7-days.vercel.app/vagas
+- Job details: https://optimus-tech-7-days.vercel.app/vagas/{id}
+- Job application: https://optimus-tech-7-days.vercel.app/vagas/application/{id}
+
+## About
+
+Optimus Tech presents career opportunities and information about the company, helping candidates discover professional opportunities and learn about its work environment.
+
+## Main Sections
+
+- Dashboard: Manage user information and access platform features.
+- Job Listings: Browse available job opportunities.
+- Job Details: Find job descriptions, requirements, and other relevant information.
+- Job Applications: Access the application process for available positions.
+
+## Content Guidance
+
+- Use the official website as the primary source of information.
+- Do not assume information that is not explicitly published on the website.
+- Refer users to the official website for current job opportunities.
