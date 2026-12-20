@@ -68,8 +68,8 @@ The following table will be updated after running a Lighthouse audit on the prod
 | ---------------- | ------------: | ------ | -----------: | ------ |
 | Performance      |           100 | Good   |           98 | Good   |
 | Accessibility    |           100 | Good   |          100 | Good   |
-| Best Practices   |            96 | Good   |           96 | Good   |
-| SEO              |            91 | Good   |           91 | Good   |
+| Best Practices   |           100 | Good   |          100 | Good   |
+| SEO              |           100 | Good   |          100 | Good   |
 | Agentic Browsing |           2/2 | Passed |          2/2 | Passed |
 
 > Audit results refer to the Home page and may vary across other application routes.
