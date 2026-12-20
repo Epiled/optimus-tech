@@ -17,6 +17,7 @@ export const AppRoutes = () => {
           <Route path={paths.jobs} element={<NotFound />} />
           <Route path={paths.jobDetails(":id")} element={<NotFound />} />
           <Route path={paths.application(":id")} element={<NotFound />} />
+          <Route path={paths.notFound} element={<NotFound />} />
         </Route>
 
         <Route element={<AuthLayout />}>
@@ -27,8 +28,6 @@ export const AppRoutes = () => {
         <Route element={<DashboardLayout />}>
           <Route path={paths.dashboard} element={<NotFound />} />
         </Route>
-
-        <Route path={paths.notFound} element={<NotFound />} />
       </Routes>
     </BrowserRouter>
   );
